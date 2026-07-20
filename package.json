@@ -1,0 +1,50 @@
+{
+  "name": "vaparklink",
+  "version": "1.0.1",
+  "description": "Auto Lavalink Connection for Discord Bots - Auto-connect to free Lavalink nodes worldwide",
+  "main": "obfuscated/index.js",
+  "types": "obfuscated/index.d.ts",
+  "files": [
+    "obfuscated/",
+	"LICENSE",
+    "README.md"
+  ],	
+  "keywords": [
+    "lavalink",
+    "discord-bot",
+    "riffy",
+    "music-bot",
+    "vaparklink",
+    "auto-lavalink",
+    "free-lavalink",
+    "discord.js"
+  ],
+  "author": "Kritsdika <CEO of FlashX>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/parkontop/vaparklink"
+  },
+  "bugs": {
+    "url": "https://github.com/parkontop/vaparklink/issues"
+  },
+  "homepage": "https://github.com/parkontop/vaparklink#readme",
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "peerDependencies": {
+    "discord.js": ">=14.0.0",
+    "riffy": ">=1.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
